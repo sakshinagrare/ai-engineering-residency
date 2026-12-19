@@ -29,3 +29,17 @@ The AI Engineering Residency is a practical learning initiative focused on devel
 This repository will serve as a central place to document my technical learning, experiments, assignments, and project development.
 
 More updates will be added as I progress through the residency.
+
+
+## Technical Goals
+
+My primary technical goals during the AI Engineering Residency are:
+
+1. Strengthen my Python programming and problem-solving skills.
+2. Understand the fundamentals of Artificial Intelligence and Machine Learning.
+3. Explore Large Language Models and Prompt Engineering.
+4. Learn how to develop AI-powered applications.
+5. Understand REST API development and integration.
+6. Practice version control and collaborative development using Git and GitHub.
+7. Build practical projects that solve real-world problems.
+
