@@ -71,3 +71,36 @@ The following roadmap represents my planned learning activities:
 - Testing and debugging
 - Documentation and deployment
 
+
+## Git and GitHub Workflow
+
+The following Git workflow is used to manage this repository:
+
+1. Clone the repository to the local system.
+2. Create a separate feature branch.
+3. Make changes to project files.
+4. Stage changes using git add.
+5. Save changes using git commit.
+6. Push the feature branch to GitHub.
+7. Create a Pull Request.
+8. Review and merge the Pull Request into main.
+
+## Key Learnings
+
+Through this practical assignment, I aim to understand:
+
+- Repository creation and management.
+- Version control using Git.
+- Creating and managing branches.
+- Writing meaningful commit messages.
+- Pushing local changes to GitHub.
+- Creating and merging Pull Requests.
+- Maintaining clear project documentation.
+
+## Future Improvements
+
+- Add practical Python and AI experiments.
+- Implement small Machine Learning projects.
+- Explore LLM-based application development.
+- Document project outcomes and technical learnings.
+
