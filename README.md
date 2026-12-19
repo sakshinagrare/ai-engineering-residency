@@ -43,3 +43,31 @@ My primary technical goals during the AI Engineering Residency are:
 6. Practice version control and collaborative development using Git and GitHub.
 7. Build practical projects that solve real-world problems.
 
+
+
+## Learning Roadmap
+
+The following roadmap represents my planned learning activities:
+
+### Phase 1: Development Fundamentals
+- Python programming
+- Data structures and algorithms
+- Git and GitHub fundamentals
+
+### Phase 2: AI and Machine Learning
+- Machine Learning concepts
+- Data preprocessing
+- Model training and evaluation
+
+### Phase 3: Generative AI
+- Large Language Models
+- Prompt Engineering
+- AI application development
+- RAG fundamentals
+
+### Phase 4: Practical Implementation
+- Building AI-powered applications
+- REST API integration
+- Testing and debugging
+- Documentation and deployment
+
